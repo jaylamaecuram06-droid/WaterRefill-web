@@ -263,3 +263,37 @@ input:focus, select:focus {
 .status-badge.gcash { background-color: #e0f2fe; color: #0369a1; }
 
 .no-data { text-align: center; color: var(--text-muted); padding: 2rem; }
+
+/* Kapag ang screen ay mas maliit sa 768px (Mobile Phones) */
+@media screen and (max-width: 768px) {
+    /* Itago ang table headers */
+    table thead {
+        display: none;
+    }
+
+    /* Gawing block ang bawat row para maging mukhang card */
+    table, table tbody, table tr, table td {
+        display: block;
+        width: 100%;
+    }
+
+    table tr {
+        margin-bottom: 15px;
+        border: 1px solid #e0e0e0;
+        border-radius: 8px;
+        padding: 10px;
+        background: #fff;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+
+    /* Lagyan ng label ang bawat cell gamit ang data attributes o ayusin ang padding */
+    table td {
+        text-align: left;
+        padding: 8px 5px;
+        border-bottom: 1px solid #f0f0f0;
+    }
+    
+    table td:last-child {
+        border-bottom: none;
+    }
+}
